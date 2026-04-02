@@ -7,12 +7,12 @@ import { supabase } from '@/lib/supabaseClient';
 import { FaMapMarkerAlt } from 'react-icons/fa';
 import Link from 'next/link';
 import RatingForm from '@/components/RatingForm';
-import ReviewList from '@/components/ReviewList';
+ ReviewList from '@/components/ReviewList';
 
 export default function RestaurantDetailsPage() {
   const { id } = useParams();
   const [restaurant, setRestaurant] = useState(null);
-  const [loading, setLoading] = useState(true);
+   [loading, setLoading] = useState(true);
 
   const fetchRestaurantDetails = async () => {
     setLoading(true);
