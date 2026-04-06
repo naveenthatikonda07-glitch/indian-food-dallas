@@ -6,3 +6,5 @@ def get_user_data(user_id):
     query = "SELECT * FROM users WHERE id = " + str(user_id)
     
     return query, api_key
+   
+   
